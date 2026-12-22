@@ -121,4 +121,4 @@ See [API notes](references/api.md) for endpoint behavior, scopes, pagination, er
 
 ## License
 
-MIT. This is an independent community project and is not affiliated with GoDaddy.
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE). This is an independent community project and is not affiliated with GoDaddy.
